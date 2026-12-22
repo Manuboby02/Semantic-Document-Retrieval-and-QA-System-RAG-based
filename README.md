@@ -1,4 +1,4 @@
-# 📄 PDF Chatbot with Gemini API
+# Semantic Document Retrieval & QA System (RAG-based)
 
 An intelligent PDF Question-Answering application built using **Streamlit**, **FAISS**, **Sentence Transformers**, and **Google Gemini API**.
 
@@ -33,8 +33,8 @@ This application allows users to upload a PDF and ask questions based on its con
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/Manuboby02/PDF-Chat-Bot.git
-cd PDF-Chat-Bot
+git clone https://github.com/Manuboby02/Semantic-Document-Retrieval-and-QA-System-RAG-based.git
+cd Semantic-Document-Retrieval-and-QA-System-RAG-based
 ```
 
 ### 2️⃣ Create a virtual environment
